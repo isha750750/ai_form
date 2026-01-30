@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #121224;
+  color: #fff;
+}
+textarea:focus {
+  outline: none;
+  border: 1px solid #ff7f50;
+}
+button:hover {
+  opacity: 0.8;
+}
